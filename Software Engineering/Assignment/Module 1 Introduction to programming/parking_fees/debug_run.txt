@@ -1,0 +1,18 @@
+BEFORE - scanf without & (input F, 3): program crashes
+DEBUG: start
+Vehicle type (T/F): DEBUG: type = F
+Hours parked: 
+(exit code 139)
+
+BEFORE - & added, logic bug remains: first hour is charged
+DEBUG: start
+Vehicle type (T/F): DEBUG: type = F
+Hours parked: DEBUG: hours = 3
+Fee: Rs. 90
+
+(exit code 0)
+
+AFTER - both bugs fixed, DEBUG lines removed
+Vehicle type (T/F): Hours parked: Fee: Rs. 60
+
+(exit code 0)

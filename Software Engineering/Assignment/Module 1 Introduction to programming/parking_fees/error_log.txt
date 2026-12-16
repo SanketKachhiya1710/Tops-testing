@@ -1,0 +1,3 @@
+parking_fee_bugs.c:8:5: error: expected ',' or ';' before 'printf'
+parking_fee_bugs.c:19:9: error: 'fe' undeclared (first use in this function); did you mean 'f'?
+parking_fee_bugs.c:25:5: error: expected declaration or statement at end of input
