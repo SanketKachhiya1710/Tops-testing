@@ -1,0 +1,22 @@
+Algorithm: Pick the cheapest mobile recharge plan
+
+Plans (listed cheapest first)
+  Plan A: ₹199, 28 days, 1 GB per day
+  Plan B: ₹299, 28 days, 2 GB per day
+  Plan C: ₹449, 56 days, 3 GB per day
+
+A plan fits when its GB per day >= the data needed AND its validity >= the days needed.
+
+ 1. Start.
+ 2. Store Plans A, B and C in order of price, cheapest first.
+ 3. Read the daily data need (in GB).
+ 4. Read the number of days needed.
+ 5. IF Plan A fits, go to step 8, ELSE go to step 6.
+ 6. IF Plan B fits, go to step 9, ELSE go to step 7.
+ 7. IF Plan C fits, go to step 10, ELSE go to step 12.
+ 8. Set the chosen plan to Plan A, then go to step 11.
+ 9. Set the chosen plan to Plan B, then go to step 11.
+10. Set the chosen plan to Plan C.
+11. Display the chosen plan and its price, then go to step 13.
+12. Display "No plan fits".
+13. Stop.

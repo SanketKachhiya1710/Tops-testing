@@ -1,0 +1,23 @@
+Trace of boxes visited (names exactly as labelled in the flowchart)
+
+Input 1: 1.5 GB per day for 28 days
+1. Start
+2. Store Plans A, B, C
+3. Input daily data need (GB)
+4. Input days needed
+5. Does Plan A fit?
+6. Does Plan B fit?
+7. Set chosen plan = Plan B
+8. Output chosen plan and price
+9. End
+
+Input 2: 10 GB per day for 28 days
+1. Start
+2. Store Plans A, B, C
+3. Input daily data need (GB)
+4. Input days needed
+5. Does Plan A fit?
+6. Does Plan B fit?
+7. Does Plan C fit?
+8. Output No plan fits
+9. End
