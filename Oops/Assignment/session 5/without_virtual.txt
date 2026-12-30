@@ -1,0 +1,37 @@
+--- Standard room ---
+Room 101 | Guest: Aarav | Nights: 2
+Breakfast: true
+
+--- Deluxe room ---
+Room 201 | Guest: Diya | Nights: 3
+AC charge: Rs 500
+
+--- Suite room ---
+Room 301 | Guest: Kabir | Nights: 1
+AC charge: Rs 800
+All fields: 301, Kabir, 1 night(s), AC Rs 800, lounge true
+
+--- Basic bills ---
+Standard: Rs 3000
+Deluxe:   Rs 7500
+Suite:    Rs 4000
+
+--- Overloaded bill() ---
+Rate only:        Rs 4000
+With discount:    Rs 3600
+With discount+GST: Rs 4032
+
+--- tariff() on objects ---
+Room:     Rs 1000
+Standard: Rs 1700
+Deluxe:   Rs 3000
+Suite:    Rs 4500
+
+--- tariff() through Room* ---
+Room 101: Rs 1000
+Room 102: Rs 1000
+Room 201: Rs 1000
+Room 202: Rs 1000
+Room 301: Rs 1000
+Room 302: Rs 1000
+Total daily income: Rs 6000

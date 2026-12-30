@@ -1,0 +1,30 @@
+CLASS PLAN: Flat (C++)
+
+Each Flat object holds one flat. The register becomes five Flat objects.
+
+DATA MEMBERS (private)
+  flatNo   int
+  owner    std::string
+  due      int
+
+MEMBER FUNCTIONS (public)
+  Flat(int flatNo, std::string owner, int due)   constructor, no return type
+  void show() const
+  bool pay_due(int amount)
+  bool apply_discount(int amount)
+
+REPLACEMENT MAP (C item -> class member)
+  Global array flat_no[]   -> data member flatNo
+  Global array owner[][]   -> data member owner
+  Global array due[]       -> data member due
+  Function show_all()      -> show(), called on each of the five objects
+  Function pay_due()       -> pay_due(); the object replaces the index
+  Function bad_discount()  -> apply_discount(), one flat, checked amount
+  Function main()          -> constructor takes over setting up each flat
+                              (main() itself stays, to create the objects)
+  Function check()         -> constructor, which rejects invalid values
+
+RULES THE CLASS ENFORCES
+  - Starting due must be 500 to 3000.
+  - A payment or discount must be above 0 and not more than the due.
+  - due is private, so "due = -999" from main() will not compile.

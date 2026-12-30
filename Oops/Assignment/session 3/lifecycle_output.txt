@@ -1,0 +1,54 @@
+--- Constructors ---
+Flat 0 | Vacant | Due: Rs 0.00
+Flat 106 | Isha | Due: Rs 1800.00
+
+--- Copy constructor ---
+Copy constructor called
+Flat 106 | Isha | Due: Rs 1800.00
+Flat 106 | Isha (copy) | Due: Rs 1300.00
+
+--- Outer block starts ---
+--- Inner block starts ---
+--- Inner block ends ---
+Flat closed: 203
+Flat closed: 202
+--- Outer block ends ---
+Flat closed: 201
+--- After both blocks ---
+
+--- Receipt call starts ---
+Copy constructor called
+Receipt: Flat 106 | Isha (copy) | Due: Rs 1800.00
+Flat closed: 106
+--- Receipt call ends ---
+
+--- Pay and fine tests ---
+Flat 1 | Demo | Due: Rs 1200.00
+Flat 1 | Demo | Due: Rs 700.00
+Flat 1 | Demo | Due: Rs 0.00
+Flat 1 | Demo | Due: Rs 200.00
+
+--- Register ---
+Flat 101 | Aarav | Due: Rs 1500.00
+Flat 102 | Diya | Due: Rs 2000.00
+Flat 103 | Kabir | Due: Rs 500.00
+Flat 104 | Meera | Due: Rs 3000.00
+Flat 105 | Rohan | Due: Rs 2500.00
+Total outstanding: Rs 9500.00
+
+Flat number (101-105, 0 to finish): 
+--- Final register ---
+Flat 101 | Aarav | Due: Rs 1500.00
+Flat 102 | Diya | Due: Rs 2000.00
+Flat 103 | Kabir | Due: Rs 500.00
+Flat 104 | Meera | Due: Rs 3000.00
+Flat 105 | Rohan | Due: Rs 2500.00
+Flat closed: 105
+Flat closed: 104
+Flat closed: 103
+Flat closed: 102
+Flat closed: 101
+Flat closed: 1
+Flat closed: 106
+Flat closed: 106
+Flat closed: 0

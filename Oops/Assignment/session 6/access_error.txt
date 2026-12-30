@@ -1,0 +1,11 @@
+hotel_booking.cpp: In function 'int main()':
+hotel_booking.cpp:141:27: error: 'int Room::nights' is private within this context
+  141 |     std::cout << standard.nights;
+      |                           ^~~~~~
+hotel_booking.cpp:9:9: note: declared private here
+    9 |     int nights;
+      |         ^~~~~~
+hotel_booking.cpp:141:27: note: field 'int Room::nights' can be accessed via 'int Room::get_nights() const'
+  141 |     std::cout << standard.nights;
+      |                           ^~~~~~
+      |                           get_nights()
